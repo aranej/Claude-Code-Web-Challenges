@@ -1,16 +1,16 @@
 # 🔥 Claude Code on the Web - Brutal Challenges
 
-**Maximálne otáčky. Žiadne kompromisy. Len kvalita.**
+**Maximum RPM. No Compromises. Quality Only.**
 
-> Toto nie je zbierka jednoduchých zadaní. Toto sú **research-driven challenges** ktoré ťahajú Claude Code na jeho limity. Každé zadanie vyžaduje hlbokú analýzu, web research, brainstorming a produkciu materials na **must-have úrovni**.
+> This isn't a collection of simple tasks. These are **research-driven challenges** that push Claude Code to its limits. Each assignment requires deep analysis, web research, brainstorming, and production of **must-have** level materials.
 
 ---
 
-## 📊 Stav Kreditov
+## 📊 Credit Status
 
-- **Max Plan**: $1,000 kreditov (platné do 18. novembra 2025)
-- **Pro Plan**: $250 kreditov (platné do 18. novembra 2025)
-- **Aktuálny zostatok**: 918 kreditov
+- **Max Plan**: $1,000 credits (valid until November 18, 2025)
+- **Pro Plan**: $250 credits (valid until November 18, 2025)
+- **Current Balance**: 918 credits
 
 ---
 
@@ -18,15 +18,15 @@
 
 ### 💡 Reddit Community Wisdom
 
-Zhromaždené od power userov z r/ClaudeAI, r/ClaudeCode a ďalších komunít:
+Collected from power users on r/ClaudeAI, r/ClaudeCode and other communities:
 
-#### **1. Detailné Inštrukcie = Menej Iterácií**
+#### **1. Detailed Instructions = Fewer Iterations**
 
 ```markdown
-❌ ZLE:
-"Oprav bug v autentifikácii"
+❌ WRONG:
+"Fix authentication bug"
 
-✅ SPRÁVNE:
+✅ RIGHT:
 "Fix the authentication timeout in src/auth.js where users 
 are logged out after 15min instead of configured 30min. 
 The issue is in the JWT token refresh logic - tokens should 
@@ -35,7 +35,7 @@ too late. Use standard JWT refresh token approach with
 separate refresh endpoint."
 ```
 
-**Impact**: 60-70% redukcia zbytočných iterácií
+**Impact**: 60-70% reduction in unnecessary iterations
 
 ---
 
@@ -47,21 +47,21 @@ Session 2: Frontend refactor           → 38 min
 Session 3: Documentation generation    → 22 min
 Session 4: Test suite creation         → 31 min
 
-Total: ~2 hodiny pre prácu, ktorá by sekvenčne trvala 6+ hodín
+Total: ~2 hours for work that would take 6+ hours sequentially
 ```
 
-**Power Move**: Využi web verziu práve pre paralelizáciu!
+**Power Move**: Use web version specifically for parallelization!
 
 ---
 
 #### **3. 5-Hour Limit Hack** ⏰
 
 ```
-09:00 → Send quick "Hi" using Haiku (starts 5hr window)
-14:00 → Window resets  
-14:00-19:00 → Full 5hr session available
+09:00 AM → Send quick "Hi" using Haiku (starts 5hr window)
+02:00 PM → Window resets  
+02:00-07:00 PM → Full 5hr session available
 
-Result: 6 hodín capacity v jednom pracovnom dni!
+Result: 6 hours capacity in one work day!
 ```
 
 ---
@@ -69,14 +69,14 @@ Result: 6 hodín capacity v jednom pracovnom dni!
 #### **4. Strategic Model Selection**
 
 ```markdown
-🟢 HAIKU 4.5 (lacnejší, rýchlejší):
+🟢 HAIKU 4.5 (cheaper, faster):
 - Simple bugfixes
 - Code formatting  
 - Documentation generation
 - Test case writing
 - Boilerplate code
 
-🟠 SONNET 4.5 (drahší, inteligentnejší):
+🟠 SONNET 4.5 (more expensive, smarter):
 - Complex debugging
 - Architecture decisions
 - Algorithm optimization
@@ -84,19 +84,19 @@ Result: 6 hodín capacity v jednom pracovnom dni!
 - Novel problem solving
 ```
 
-**Ratio**: 70% Haiku / 30% Sonnet = optimálny token usage
+**Ratio**: 70% Haiku / 30% Sonnet = optimal token usage
 
 ---
 
 #### **5. CLAUDE.md File Management**
 
-**Problem**: 40kb+ CLAUDE.md súbory = context overflow
+**Problem**: 40kb+ CLAUDE.md files = context overflow
 
 **Solution**:
 ```bash
-# Extrahuj opakujúce sa patterns do Skills
-# Udržiavaj len esenciálne pravidlá v CLAUDE.md
-# Vytváraj timestamped backups
+# Extract repeating patterns into Skills
+# Keep only essential rules in CLAUDE.md
+# Create timestamped backups
 
 Result: 29% size reduction reported by users
 ```
@@ -137,14 +137,14 @@ Agent 4 (Docs):        feature/documentation
 #### **⚠️ ALWAYS Backup Before Server Access**
 
 ```
-Real story od Reddit usera:
+Real story from Reddit user:
 "Claude removed all my VPS data in 5 minutes when 
 I asked it to fix Penpot backend issue"
 
 Lesson: BACKUP. EVERYTHING. BEFORE. GIVING. ACCESS.
 ```
 
-#### **⚠️ Web vs CLI - Kedy Čo Použiť**
+#### **⚠️ Web vs CLI - When To Use What**
 
 ```
 🌐 CLAUDE CODE WEB:
@@ -166,26 +166,26 @@ Lesson: BACKUP. EVERYTHING. BEFORE. GIVING. ACCESS.
 
 ### 📈 Credit Optimization Strategies
 
-#### **Maximum ROI Tasks** (prioritizuj tieto):
+#### **Maximum ROI Tasks** (prioritize these):
 
 1. **Batch Bug Fixes** (parallel sessions)
-   - ROI: Vysoké - rýchle riešenia, paralelne
+   - ROI: High - fast solutions, parallelizable
    
 2. **Documentation Generation**  
-   - ROI: Vysoké - nízka náročnosť, vysoká hodnota
+   - ROI: High - low effort, high value
 
 3. **Test Suite Creation**
-   - ROI: Stredné-Vysoké - jednorazová investícia, dlhodobý benefit
+   - ROI: Medium-High - one-time investment, long-term benefit
 
 4. **Database Migrations/Cleanup**
-   - ROI: Vysoké - automatizácia náročných operácií
+   - ROI: High - automation of tedious operations
 
 5. **Legacy Code Refactoring**
-   - ROI: Stredné - závisí od komplexity
+   - ROI: Medium - depends on complexity
 
-#### **Tasks To Avoid** (neoptimálne pre web):
+#### **Tasks To Avoid** (not optimal for web):
 
-❌ Experimental UI iteration (potrebuješ visual feedback)  
+❌ Experimental UI iteration (need visual feedback)  
 ❌ Vague "figure it out" prompts (token waste)  
 ❌ Tasks requiring constant manual intervention  
 ❌ One-off simple edits (use IDE instead)
@@ -238,16 +238,16 @@ ROI: 10x+ time savings
 
 #### **📋 Challenge Brief**
 
-**Objective**: Vytvor definitívny, must-have guide pre prácu s GitHubom pri LLM-assisted development.
+**Objective**: Create the definitive, must-have guide for working with GitHub in LLM-assisted development.
 
-**Nie obyčajnú príručku. Nie ďalší generický tutorial.**
+**Not just another guide. Not another generic tutorial.**
 
-Vytvor **framework** ktorý:
-- ✅ Má pridanú hodnotu nad existujúce resources
-- ✅ Je postavený na deep research & analysis  
-- ✅ Obsahuje logickú štruktúru a coherentný flow
-- ✅ Je actionable - developer ho otvorí a VIE ČO ROBIŤ
-- ✅ Špecializovaný pre LLM-assisted coding workflows
+Create a **framework** that:
+- ✅ Has unique value over existing resources
+- ✅ Is built on deep research & analysis  
+- ✅ Contains logical structure and coherent flow
+- ✅ Is actionable - developer opens it and KNOWS WHAT TO DO
+- ✅ Specialized for LLM-assisted coding workflows
 
 ---
 
@@ -256,22 +256,22 @@ Vytvor **framework** ktorý:
 **Phase 1: Workflow Analysis** (Mandatory First Step)
 
 ```markdown
-TASK: Analyzuj tento projekt do najmenších detailov
+TASK: Analyze this project to the smallest detail
 URL: https://github.com/aranej/Cosmic-VoidVoyage
 
-Čo hľadáš:
-✓ Commit message patterns a štruktúra
+What to look for:
+✓ Commit message patterns and structure
 ✓ Branch naming conventions  
-✓ PR workflow (ak existujú PRs)
+✓ PR workflow (if PRs exist)
 ✓ Issue tracking approach
 ✓ Directory structure logic
 ✓ Documentation strategy
 ✓ Code organization principles
-✓ Git hooks (ak sú)
-✓ CI/CD patterns (ak sú)
+✓ Git hooks (if any)
+✓ CI/CD patterns (if any)
 ✓ Collaboration signals
 
-Výstup: Comprehensive breakdown dokumentu s insights
+Output: Comprehensive breakdown document with insights
 ```
 
 **Phase 2: Deep Web Research** (Go Beyond First Page)
@@ -315,8 +315,8 @@ QUALITY BAR:
 
 ```markdown
 ROUND 1: Initial Ideation
-- List všetky možné sekcie & topics
-- Identifikuj gaps v existujúcich guides
+- List all possible sections & topics
+- Identify gaps in existing guides
 - Define unique value propositions
 - Sketch 3 different structure approaches
 
@@ -339,16 +339,16 @@ ROUND 3: Finalization
 #### **📐 Structure Requirements**
 
 ```markdown
-Minimálne požadované sekcie:
+Minimum required sections:
 
 1. EXECUTIVE SUMMARY
-   - Prečo tento guide existuje
-   - Čo sa naučíš
-   - Pre koho je (audience)
-   - Ako ho používať
+   - Why this guide exists
+   - What you'll learn
+   - Who it's for (audience)
+   - How to use it
 
 2. FOUNDATIONS
-   - Git fundamentals (ale LLM-enhanced)
+   - Git fundamentals (but LLM-enhanced)
    - GitHub platform overview
    - Mental model for LLM collaboration
 
@@ -403,7 +403,7 @@ Minimálne požadované sekcie:
 
 ```markdown
 ✅ COMPREHENSIVE
-   - Minimum 8,000 words (ideálne 12,000+)
+   - Minimum 8,000 words (ideally 12,000+)
    - Cover edge cases, not just happy paths
    - Include real examples from research
 
@@ -486,12 +486,12 @@ If ANY answer is "No" → iterate more
 
 #### **🚀 Deliverables**
 
-1. **GITHUB_WORKFLOW_GUIDE.md** (hlavný dokument)
-   - Kompletný guide podľa specs vyššie
+1. **GITHUB_WORKFLOW_GUIDE.md** (main document)
+   - Complete guide per specs above
    
 2. **RESEARCH_NOTES.md**
-   - Všetky sources & insights z research fázy
-   - Organizované podľa kategórií
+   - All sources & insights from research phase
+   - Organized by categories
    
 3. **TEMPLATES/** (folder)
    - Commit message templates
@@ -515,15 +515,15 @@ If ANY answer is "No" → iterate more
 #### **💬 Interaction Style**
 
 ```markdown
-Požadovaný approach:
+Required approach:
 
-🔴 NIE TAKTO:
-"Hotovo! Tu je tvoj guide."
+🔴 NOT LIKE THIS:
+"Done! Here's your guide."
 → Shows generic 2000-word document
 → No research visible
 → Looks like every other guide online
 
-🟢 TAKTO:
+🟢 LIKE THIS:
 Phase 1 Complete: Cosmic-VoidVoyage Analysis
 → Shows detailed breakdown
 → Lists 15+ specific insights discovered
@@ -552,12 +552,12 @@ Phase 5: Delivery
 
 ---
 
-#### **⚠️ Brutálne Dôležité Pravidlá**
+#### **⚠️ Brutally Important Rules**
 
 ```markdown
-1. ČAS NIE JE PROBLÉM - KVALITA JE
-   - Ak potrebuješ 6 hodín research, použi ich
-   - Lepšie 1 skvelý guide než 5 priemerných
+1. TIME IS NOT THE PROBLEM - QUALITY IS
+   - If you need 6 hours research, use it
+   - Better 1 great guide than 5 average ones
 
 2. WEB RESEARCH IS MANDATORY
    - Use FetchUrl tool
@@ -616,7 +616,7 @@ Expected Usage:
 - Writing phase: 60-120 credits
 - Review & polish: 20-40 credits
 
-Total: 150-270 credits (variabilné podľa hĺbky)
+Total: 150-270 credits (variable depending on depth)
 
 Worth it? ABSOLUTELY.
 This is exactly what web credits are for.
@@ -659,18 +659,18 @@ Next Challenges: TBD
 
 ## 🤝 Contributing
 
-Ak máš návrhy na ďalšie brutal challenges alebo improvements na existujúce:
+If you have suggestions for additional brutal challenges or improvements to existing ones:
 
-1. Open an issue s návrhom
-2. Popíš challenge concept
-3. Definuj success criteria  
-4. Odhadni credit budget
+1. Open an issue with your proposal
+2. Describe the challenge concept
+3. Define success criteria  
+4. Estimate credit budget
 
 ---
 
 ## 📜 License
 
-MIT License - Rob čo chceš, len udržuj kvalitu vysokú! 🔥
+MIT License - Take what you want, just keep the quality high! 🔥
 
 ---
 
@@ -680,6 +680,6 @@ MIT License - Rob čo chceš, len udržuj kvalitu vysokú! 🔥
 
 ---
 
-**Remember**: Toto nie sú obvyklé AI prompts. Toto sú **research expeditions**. Quality over quantity. Depth over breadth. Excellence is the only acceptable outcome.
+**Remember**: These aren't typical AI prompts. These are **research expeditions**. Quality over quantity. Depth over breadth. Excellence is the only acceptable outcome.
 
 Let's push Claude Code to its absolute limits. 🚀
